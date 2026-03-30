@@ -38,3 +38,6 @@ error_log
 # Other
 .DS_Store
 Thumbs.db
+cgi-bin/
+check_users.php
+debug_categories.php
